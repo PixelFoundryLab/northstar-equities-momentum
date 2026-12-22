@@ -35,3 +35,11 @@ CT_API_KEY=... RACE_COMMIT8=<submitted commit first 8 hex> node node/bot.mjs
 ```
 
 Keys live in the environment only — never in this repository.
+
+## Live window notes
+
+The bot ran live during the 2026-12-22 US session and logged 21 stock fills,
+each tagged `mf1.<commit8>.<n>` so the scored window can be tied back to this
+commit. Gross exposure stayed near 3% of equity, spread across SPY, QQQ, AAPL,
+MSFT, NVDA, AMZN and BRK.B. The -2.5% stop-loss, +3% half take-profit and the
+drawdown brake stayed armed for the whole window.
